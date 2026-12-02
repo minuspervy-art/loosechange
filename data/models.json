@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T05:50:23.321261Z",
- "reliability_at": "2026-12-01T05:50:23.321261Z",
+ "generated_at": "2026-12-02T02:47:25.585486Z",
+ "reliability_at": "2026-12-02T02:47:25.585486Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 472,
+ "total_models": 468,
  "models": [
   {
    "id": "baidu/ernie-5.5-flash-preview:free",
@@ -242,7 +242,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 98.68055555555556,
+    "uptime_1d": 99.79166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -288,7 +288,7 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1088.0,
+      "elo": 1091.0,
       "win_rate": 33.8,
       "rank": 44
      },
@@ -302,29 +302,29 @@
      {
       "arena": "models",
       "category": "asciiart",
-      "elo": 1099.0,
+      "elo": 1098.0,
       "win_rate": 39.2,
-      "rank": 62
+      "rank": 64
      },
      {
       "arena": "models",
       "category": "codecategories",
       "elo": 1184.0,
-      "win_rate": 35.4,
+      "win_rate": 35.3,
       "rank": 97
      },
      {
       "arena": "models",
       "category": "dataviz",
-      "elo": 1135.0,
+      "elo": 1134.0,
       "win_rate": 37.3,
       "rank": 93
      },
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1109.0,
-      "win_rate": 35.3,
+      "elo": 1108.0,
+      "win_rate": 35.2,
       "rank": 92
      },
      {
@@ -337,8 +337,8 @@
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1121.0,
-      "win_rate": 35.4,
+      "elo": 1122.0,
+      "win_rate": 35.5,
       "rank": 97
      },
      {
@@ -352,7 +352,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
+    "uptime_1d": 85.55555555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -397,7 +397,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 98.47222222222223,
+    "uptime_1d": 99.51388888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -446,43 +446,43 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 877.0,
-      "win_rate": 18.8,
-      "rank": 30
+      "elo": 878.0,
+      "win_rate": 19.0,
+      "rank": 31
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1074.0,
-      "win_rate": 33.9,
-      "rank": 46
+      "elo": 1073.0,
+      "win_rate": 33.6,
+      "rank": 47
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1087.0,
-      "win_rate": 28.1,
-      "rank": 96
+      "elo": 1083.0,
+      "win_rate": 27.6,
+      "rank": 97
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1189.0,
-      "win_rate": 31.9,
+      "elo": 1188.0,
+      "win_rate": 31.8,
       "rank": 95
      },
      {
       "arena": "models",
       "category": "dataviz",
-      "elo": 1097.0,
+      "elo": 1095.0,
       "win_rate": 27.5,
       "rank": 109
      },
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1068.0,
-      "win_rate": 27.1,
+      "elo": 1067.0,
+      "win_rate": 26.9,
       "rank": 108
      },
      {
@@ -490,7 +490,7 @@
       "category": "svg",
       "elo": 1112.0,
       "win_rate": 25.8,
-      "rank": 79
+      "rank": 78
      },
      {
       "arena": "models",
@@ -503,8 +503,8 @@
       "arena": "models",
       "category": "website",
       "elo": 1206.0,
-      "win_rate": 34.6,
-      "rank": 93
+      "win_rate": 34.5,
+      "rank": 94
      }
     ]
    },
@@ -579,63 +579,6 @@
    "congested_at": null
   },
   {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-   "context_length": 1048576,
-   "max_completion_tokens": 943718,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logprobs",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "reasoning",
-    "reasoning_effort",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
-    "top_logprobs",
-    "top_p"
-   ],
-   "created": 1793207893,
-   "expiration_date": null,
-   "knowledge_cutoff": null,
-   "is_free_variant": true,
-   "is_router": false,
-   "benchmarks": {
-    "intelligence": null,
-    "coding": null,
-    "agentic": null,
-    "design_arena": []
-   },
-   "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
-    "latency_30m": null,
-    "throughput_30m": null,
-    "providers": 1
-   },
-   "first_seen": "2026-11-13T01:52:25.645393Z",
-   "access": null,
-   "access_checked_at": null,
-   "congested_at": null
-  },
-  {
    "id": "recursive/flint-v1.0:free",
    "name": "Recursive: Flint (free)",
    "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
@@ -679,6 +622,45 @@
     "providers": 1
    },
    "first_seen": "2026-10-21T21:46:40.476259Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
+   "context_length": 1000000,
+   "max_completion_tokens": 900000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "tool_choice",
+    "tools"
+   ],
+   "created": 1796133865,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": 96.66666666666667,
+    "uptime_1d": 97.56427604871448,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-02T02:47:25.585486Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
