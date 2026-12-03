@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T02:47:25.585486Z",
- "reliability_at": "2026-12-02T02:47:25.585486Z",
+ "generated_at": "2026-12-03T02:29:02.501030Z",
+ "reliability_at": "2026-12-03T02:29:02.501030Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 468,
+ "total_models": 469,
  "models": [
   {
    "id": "baidu/ernie-5.5-flash-preview:free",
@@ -131,14 +131,14 @@
    "is_free_variant": true,
    "is_router": false,
    "benchmarks": {
-    "intelligence": 4.4,
+    "intelligence": 4.0,
     "coding": null,
     "agentic": null,
     "design_arena": []
    },
    "reliability": {
     "uptime_30m": null,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.67897271268058,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -194,7 +194,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
+    "uptime_1d": 87.91666666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -242,7 +242,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.79166666666667,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -281,78 +281,78 @@
    "is_free_variant": true,
    "is_router": false,
    "benchmarks": {
-    "intelligence": 11.8,
+    "intelligence": 12.0,
     "coding": null,
     "agentic": null,
     "design_arena": [
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1091.0,
-      "win_rate": 33.8,
+      "elo": 1100.0,
+      "win_rate": 34.6,
       "rank": 44
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1093.0,
-      "win_rate": 37.7,
-      "rank": 92
-     },
-     {
-      "arena": "models",
-      "category": "asciiart",
-      "elo": 1098.0,
-      "win_rate": 39.2,
-      "rank": 64
-     },
-     {
-      "arena": "models",
-      "category": "codecategories",
-      "elo": 1184.0,
-      "win_rate": 35.3,
+      "elo": 1083.0,
+      "win_rate": 36.9,
       "rank": 97
      },
      {
       "arena": "models",
+      "category": "asciiart",
+      "elo": 1097.0,
+      "win_rate": 39.2,
+      "rank": 65
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1182.0,
+      "win_rate": 35.0,
+      "rank": 100
+     },
+     {
+      "arena": "models",
       "category": "dataviz",
-      "elo": 1134.0,
-      "win_rate": 37.3,
-      "rank": 93
+      "elo": 1135.0,
+      "win_rate": 37.4,
+      "rank": 95
      },
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1108.0,
-      "win_rate": 35.2,
-      "rank": 92
+      "elo": 1100.0,
+      "win_rate": 34.5,
+      "rank": 93
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1111.0,
+      "elo": 1112.0,
       "win_rate": 31.9,
-      "rank": 80
+      "rank": 81
      },
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1122.0,
-      "win_rate": 35.5,
+      "elo": 1121.0,
+      "win_rate": 35.4,
       "rank": 97
      },
      {
       "arena": "models",
       "category": "website",
-      "elo": 1180.0,
-      "win_rate": 34.4,
+      "elo": 1178.0,
+      "win_rate": 34.3,
       "rank": 104
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 85.55555555555556,
+    "uptime_1d": 87.29166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -390,14 +390,14 @@
    "is_free_variant": true,
    "is_router": false,
    "benchmarks": {
-    "intelligence": 5.5,
+    "intelligence": 6.0,
     "coding": null,
     "agentic": null,
     "design_arena": []
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.51388888888889,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -439,71 +439,71 @@
    "is_free_variant": true,
    "is_router": false,
    "benchmarks": {
-    "intelligence": 13.6,
+    "intelligence": 14.0,
     "coding": null,
     "agentic": null,
     "design_arena": [
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 878.0,
-      "win_rate": 19.0,
-      "rank": 31
+      "elo": 896.0,
+      "win_rate": 20.1,
+      "rank": 34
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1073.0,
-      "win_rate": 33.6,
-      "rank": 47
+      "elo": 1080.0,
+      "win_rate": 34.2,
+      "rank": 46
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1083.0,
-      "win_rate": 27.6,
-      "rank": 97
+      "elo": 1069.0,
+      "win_rate": 26.0,
+      "rank": 100
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1188.0,
-      "win_rate": 31.8,
+      "elo": 1187.0,
+      "win_rate": 31.4,
       "rank": 95
      },
      {
       "arena": "models",
       "category": "dataviz",
-      "elo": 1095.0,
-      "win_rate": 27.5,
+      "elo": 1103.0,
+      "win_rate": 28.6,
       "rank": 109
      },
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1067.0,
-      "win_rate": 26.9,
-      "rank": 108
+      "elo": 1061.0,
+      "win_rate": 26.4,
+      "rank": 109
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1112.0,
-      "win_rate": 25.8,
-      "rank": 78
+      "elo": 1116.0,
+      "win_rate": 26.1,
+      "rank": 79
      },
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1144.0,
-      "win_rate": 32.8,
+      "elo": 1137.0,
+      "win_rate": 32.0,
       "rank": 88
      },
      {
       "arena": "models",
       "category": "website",
-      "elo": 1206.0,
-      "win_rate": 34.5,
+      "elo": 1204.0,
+      "win_rate": 34.3,
       "rank": 94
      }
     ]
@@ -579,9 +579,9 @@
    "congested_at": null
   },
   {
-   "id": "recursive/flint-v1.0:free",
-   "name": "Recursive: Flint (free)",
-   "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
+   "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
    "context_length": 262144,
    "max_completion_tokens": 235929,
    "input_modalities": [
@@ -603,9 +603,9 @@
     "top_logprobs",
     "top_p"
    ],
-   "created": 1792622765,
+   "created": 1796248465,
    "expiration_date": null,
-   "knowledge_cutoff": null,
+   "knowledge_cutoff": "2026-06-01",
    "is_free_variant": true,
    "is_router": false,
    "benchmarks": {
@@ -621,7 +621,7 @@
     "throughput_30m": null,
     "providers": 1
    },
-   "first_seen": "2026-10-21T21:46:40.476259Z",
+   "first_seen": "2026-12-03T02:29:02.501030Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
@@ -654,13 +654,61 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 97.56427604871448,
+    "uptime_30m": 100.0,
+    "uptime_1d": 79.79166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
    },
    "first_seen": "2026-12-02T02:47:25.585486Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)",
+   "description": "This model always redirects to the latest model in the Flint family.",
+   "context_length": 262144,
+   "max_completion_tokens": 235929,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "reasoning",
+    "response_format",
+    "seed",
+    "stop",
+    "temperature",
+    "tools",
+    "top_logprobs",
+    "top_p"
+   ],
+   "created": 1796252847,
+   "expiration_date": null,
+   "knowledge_cutoff": "2026-06-01",
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": null,
+    "uptime_1d": null,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 0
+   },
+   "first_seen": "2026-12-03T02:29:02.501030Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null

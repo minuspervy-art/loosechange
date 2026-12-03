@@ -196,6 +196,16 @@
    "removed": [
     "particle-ai/particle-1:free"
    ]
+  },
+  {
+   "ts": "2026-12-03T02:29:02.501030Z",
+   "added": [
+    "recursive/flint-v1.1:free",
+    "~recursive/flint-latest:free"
+   ],
+   "removed": [
+    "recursive/flint-v1.0:free"
+   ]
   }
  ]
 }
