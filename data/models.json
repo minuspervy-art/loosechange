@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T22:33:02.619411Z",
- "reliability_at": "2026-12-04T22:33:02.619411Z",
+ "generated_at": "2026-12-05T07:55:44.379109Z",
+ "reliability_at": "2026-12-05T07:55:44.379109Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 474,
+ "total_models": 472,
  "models": [
   {
    "id": "baidu/ernie-5.5-flash-preview:free",
@@ -242,7 +242,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.58333333333333,
+    "uptime_1d": 99.02777777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -288,15 +288,15 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1087.0,
-      "win_rate": 34.1,
+      "elo": 1095.0,
+      "win_rate": 34.8,
       "rank": 44
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1082.0,
-      "win_rate": 36.9,
+      "elo": 1081.0,
+      "win_rate": 36.8,
       "rank": 97
      },
      {
@@ -309,7 +309,7 @@
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1182.0,
+      "elo": 1183.0,
       "win_rate": 34.9,
       "rank": 100
      },
@@ -323,9 +323,9 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1096.0,
-      "win_rate": 34.4,
-      "rank": 93
+      "elo": 1097.0,
+      "win_rate": 34.3,
+      "rank": 95
      },
      {
       "arena": "models",
@@ -339,7 +339,7 @@
       "category": "uicomponent",
       "elo": 1118.0,
       "win_rate": 35.3,
-      "rank": 98
+      "rank": 97
      },
      {
       "arena": "models",
@@ -352,7 +352,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 94.93055555555556,
+    "uptime_1d": 98.54166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -397,7 +397,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.58333333333333,
+    "uptime_1d": 99.02777777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -446,21 +446,21 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 908.0,
-      "win_rate": 20.9,
+      "elo": 909.0,
+      "win_rate": 21.5,
       "rank": 35
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1080.0,
-      "win_rate": 34.7,
+      "elo": 1086.0,
+      "win_rate": 35.2,
       "rank": 45
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1068.0,
+      "elo": 1067.0,
       "win_rate": 25.9,
       "rank": 100
      },
@@ -468,43 +468,43 @@
       "arena": "models",
       "category": "codecategories",
       "elo": 1187.0,
-      "win_rate": 31.4,
+      "win_rate": 31.3,
       "rank": 95
      },
      {
       "arena": "models",
       "category": "dataviz",
       "elo": 1103.0,
-      "win_rate": 28.6,
+      "win_rate": 28.7,
       "rank": 109
      },
      {
       "arena": "models",
       "category": "gamedev",
       "elo": 1060.0,
-      "win_rate": 26.5,
-      "rank": 107
+      "win_rate": 26.4,
+      "rank": 109
      },
      {
       "arena": "models",
       "category": "svg",
       "elo": 1116.0,
-      "win_rate": 26.0,
+      "win_rate": 26.1,
       "rank": 79
      },
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1134.0,
-      "win_rate": 32.0,
+      "elo": 1133.0,
+      "win_rate": 31.9,
       "rank": 88
      },
      {
       "arena": "models",
       "category": "website",
-      "elo": 1203.0,
-      "win_rate": 34.2,
-      "rank": 96
+      "elo": 1202.0,
+      "win_rate": 34.1,
+      "rank": 97
      }
     ]
    },
@@ -625,7 +625,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.86111111111111,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -711,13 +711,64 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 70.625,
+    "uptime_30m": 100.0,
+    "uptime_1d": 80.90277777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
    },
    "first_seen": "2026-12-02T02:47:25.585486Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "stealth/tinsel-alpha",
+   "name": "Tinsel Alpha",
+   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+   "context_length": 1048576,
+   "max_completion_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video",
+    "file",
+    "audio"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_p"
+   ],
+   "created": 1796352012,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": false,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": 100.0,
+    "uptime_1d": 100.0,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-05T07:55:44.379109Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null

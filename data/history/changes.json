@@ -213,6 +213,13 @@
     "particle-ai/particle-1:free"
    ],
    "removed": []
+  },
+  {
+   "ts": "2026-12-05T07:55:44.379109Z",
+   "added": [
+    "stealth/tinsel-alpha"
+   ],
+   "removed": []
   }
  ]
 }
