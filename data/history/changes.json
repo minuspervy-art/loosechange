@@ -220,6 +220,13 @@
     "stealth/tinsel-alpha"
    ],
    "removed": []
+  },
+  {
+   "ts": "2026-12-07T13:38:59.115123Z",
+   "added": [],
+   "removed": [
+    "baidu/ernie-5.5-flash-preview:free"
+   ]
   }
  ]
 }
