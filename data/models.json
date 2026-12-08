@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T04:26:24.572382Z",
- "reliability_at": "2026-12-08T04:26:24.572382Z",
+ "generated_at": "2026-12-08T18:38:27.094520Z",
+ "reliability_at": "2026-12-08T18:38:27.094520Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 469,
+ "total_models": 476,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,8 +90,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
-    "uptime_1d": 99.84326018808778,
+    "uptime_30m": 100.0,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -153,6 +153,59 @@
     "providers": 1
    },
    "first_seen": "2026-11-07T06:05:47.653374Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "meta/muse-ember-1.1:free",
+   "name": "Meta: Muse Ember 1.1 (free)",
+   "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
+   "context_length": 1048576,
+   "max_completion_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video",
+    "file",
+    "audio"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "include_reasoning",
+    "max_tokens",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "created": 1796741635,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": 100.0,
+    "uptime_1d": 100.0,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-08T18:38:27.094520Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
@@ -305,7 +358,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 90.34722222222223,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -399,8 +452,8 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 909.0,
-      "win_rate": 21.2,
+      "elo": 907.0,
+      "win_rate": 21.0,
       "rank": 36
      },
      {
@@ -413,14 +466,14 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1071.0,
-      "win_rate": 26.2,
-      "rank": 100
+      "elo": 1069.0,
+      "win_rate": 26.0,
+      "rank": 101
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1187.0,
+      "elo": 1186.0,
       "win_rate": 31.3,
       "rank": 96
      },
@@ -448,16 +501,16 @@
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1128.0,
+      "elo": 1127.0,
       "win_rate": 31.2,
-      "rank": 90
+      "rank": 93
      },
      {
       "arena": "models",
       "category": "website",
-      "elo": 1203.0,
-      "win_rate": 34.2,
-      "rank": 96
+      "elo": 1202.0,
+      "win_rate": 34.1,
+      "rank": 97
      }
     ]
    },
@@ -579,8 +632,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.92977528089888,
+    "uptime_30m": 96.66666666666667,
+    "uptime_1d": 99.92795389048992,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -628,7 +681,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.86111111111111,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -667,63 +720,12 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 93.61111111111111,
+    "uptime_1d": 92.63888888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
    },
    "first_seen": "2026-12-02T02:47:25.585486Z",
-   "access": null,
-   "access_checked_at": null,
-   "congested_at": null
-  },
-  {
-   "id": "stealth/tinsel-alpha",
-   "name": "Tinsel Alpha",
-   "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
-   "context_length": 1048576,
-   "max_completion_tokens": 943718,
-   "input_modalities": [
-    "text",
-    "image",
-    "video",
-    "file",
-    "audio"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "supported_parameters": [
-    "include_reasoning",
-    "max_tokens",
-    "reasoning",
-    "reasoning_effort",
-    "response_format",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "created": 1796352012,
-   "expiration_date": "2026-12-08",
-   "knowledge_cutoff": null,
-   "is_free_variant": false,
-   "is_router": false,
-   "benchmarks": {
-    "intelligence": null,
-    "coding": null,
-    "agentic": null,
-    "design_arena": []
-   },
-   "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
-    "latency_30m": null,
-    "throughput_30m": null,
-    "providers": 1
-   },
-   "first_seen": "2026-12-05T07:55:44.379109Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null

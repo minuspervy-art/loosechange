@@ -227,6 +227,15 @@
    "removed": [
     "baidu/ernie-5.5-flash-preview:free"
    ]
+  },
+  {
+   "ts": "2026-12-08T18:38:27.094520Z",
+   "added": [
+    "meta/muse-ember-1.1:free"
+   ],
+   "removed": [
+    "stealth/tinsel-alpha"
+   ]
   }
  ]
 }
