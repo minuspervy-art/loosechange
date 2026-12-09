@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T18:38:27.094520Z",
- "reliability_at": "2026-12-08T18:38:27.094520Z",
+ "generated_at": "2026-12-09T05:52:02.487103Z",
+ "reliability_at": "2026-12-09T05:52:02.487103Z",
  "source": "https://openrouter.ai/api/v1/models",
  "total_models": 476,
  "models": [
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
+    "uptime_30m": null,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
+    "uptime_30m": null,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -162,7 +162,7 @@
    "name": "Meta: Muse Ember 1.1 (free)",
    "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
    "context_length": 1048576,
-   "max_completion_tokens": 943718,
+   "max_completion_tokens": 524288,
    "input_modalities": [
     "text",
     "image",
@@ -180,6 +180,7 @@
     "reasoning_effort",
     "repetition_penalty",
     "response_format",
+    "seed",
     "structured_outputs",
     "temperature",
     "tool_choice",
@@ -203,7 +204,7 @@
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
-    "providers": 1
+    "providers": 2
    },
    "first_seen": "2026-12-08T18:38:27.094520Z",
    "access": null,
@@ -294,9 +295,16 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1114.0,
-      "win_rate": 37.4,
+      "elo": 1115.0,
+      "win_rate": 37.6,
       "rank": 43
+     },
+     {
+      "arena": "agents",
+      "category": "spreadsheet",
+      "elo": 1160.0,
+      "win_rate": 47.6,
+      "rank": 20
      },
      {
       "arena": "models",
@@ -308,9 +316,9 @@
      {
       "arena": "models",
       "category": "asciiart",
-      "elo": 1094.0,
+      "elo": 1088.0,
       "win_rate": 39.2,
-      "rank": 66
+      "rank": 67
      },
      {
       "arena": "models",
@@ -323,7 +331,7 @@
       "arena": "models",
       "category": "dataviz",
       "elo": 1135.0,
-      "win_rate": 37.4,
+      "win_rate": 37.5,
       "rank": 94
      },
      {
@@ -352,7 +360,7 @@
       "category": "website",
       "elo": 1178.0,
       "win_rate": 34.3,
-      "rank": 104
+      "rank": 105
      }
     ]
    },
@@ -452,15 +460,15 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 907.0,
-      "win_rate": 21.0,
+      "elo": 906.0,
+      "win_rate": 20.9,
       "rank": 36
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1090.0,
-      "win_rate": 35.7,
+      "elo": 1087.0,
+      "win_rate": 35.4,
       "rank": 46
      },
      {
@@ -473,8 +481,8 @@
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1186.0,
-      "win_rate": 31.3,
+      "elo": 1187.0,
+      "win_rate": 31.4,
       "rank": 96
      },
      {
@@ -508,9 +516,9 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1202.0,
-      "win_rate": 34.1,
-      "rank": 97
+      "elo": 1204.0,
+      "win_rate": 34.3,
+      "rank": 95
      }
     ]
    },
@@ -632,8 +640,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 99.92795389048992,
+    "uptime_30m": 100.0,
+    "uptime_1d": 99.71181556195965,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -680,8 +688,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.93055555555556,
+    "uptime_30m": 96.66666666666667,
+    "uptime_1d": 99.86111111111111,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -720,7 +728,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 92.63888888888889,
+    "uptime_1d": 89.58333333333334,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
