@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-09T21:11:43.960660Z",
- "reliability_at": "2026-12-09T21:11:43.960660Z",
+ "generated_at": "2026-12-10T09:44:41.326354Z",
+ "reliability_at": "2026-12-10T09:44:41.326354Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 475,
+ "total_models": 474,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -295,14 +295,14 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1119.0,
-      "win_rate": 38.2,
+      "elo": 1117.0,
+      "win_rate": 37.8,
       "rank": 42
      },
      {
       "arena": "agents",
       "category": "spreadsheet",
-      "elo": 1160.0,
+      "elo": 1158.0,
       "win_rate": 47.6,
       "rank": 22
      },
@@ -316,14 +316,14 @@
      {
       "arena": "models",
       "category": "asciiart",
-      "elo": 1088.0,
+      "elo": 1085.0,
       "win_rate": 39.2,
-      "rank": 67
+      "rank": 65
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1182.0,
+      "elo": 1183.0,
       "win_rate": 34.9,
       "rank": 101
      },
@@ -338,7 +338,7 @@
       "arena": "models",
       "category": "gamedev",
       "elo": 1097.0,
-      "win_rate": 34.3,
+      "win_rate": 34.4,
       "rank": 95
      },
      {
@@ -460,29 +460,29 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 912.0,
-      "win_rate": 21.4,
-      "rank": 35
+      "elo": 906.0,
+      "win_rate": 20.8,
+      "rank": 36
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1089.0,
-      "win_rate": 35.6,
-      "rank": 46
+      "elo": 1092.0,
+      "win_rate": 36.4,
+      "rank": 45
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1069.0,
-      "win_rate": 26.0,
+      "elo": 1067.0,
+      "win_rate": 25.8,
       "rank": 101
      },
      {
       "arena": "models",
       "category": "codecategories",
       "elo": 1187.0,
-      "win_rate": 31.4,
+      "win_rate": 31.3,
       "rank": 96
      },
      {
@@ -495,15 +495,15 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1060.0,
-      "win_rate": 26.3,
+      "elo": 1061.0,
+      "win_rate": 26.4,
       "rank": 108
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1116.0,
-      "win_rate": 25.9,
+      "elo": 1115.0,
+      "win_rate": 25.8,
       "rank": 79
      },
      {
@@ -550,7 +550,6 @@
    "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
-    "logit_bias",
     "logprobs",
     "max_completion_tokens",
     "max_tokens",
@@ -589,64 +588,6 @@
     "providers": 0
    },
    "first_seen": "2026-10-13T08:38:51.638578Z",
-   "access": null,
-   "access_checked_at": null,
-   "congested_at": null
-  },
-  {
-   "id": "particle-ai/particle-1:free",
-   "name": "Particle AI: Particle-1 (free)",
-   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
-   "context_length": 1048576,
-   "max_completion_tokens": 943718,
-   "input_modalities": [
-    "text",
-    "image"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logit_bias",
-    "logprobs",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "reasoning",
-    "reasoning_effort",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
-    "top_logprobs",
-    "top_p"
-   ],
-   "created": 1793207893,
-   "expiration_date": null,
-   "knowledge_cutoff": null,
-   "is_free_variant": true,
-   "is_router": false,
-   "benchmarks": {
-    "intelligence": null,
-    "coding": null,
-    "agentic": null,
-    "design_arena": []
-   },
-   "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.57142857142857,
-    "latency_30m": null,
-    "throughput_30m": null,
-    "providers": 1
-   },
-   "first_seen": "2026-12-04T04:26:05.712690Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
@@ -727,8 +668,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 83.33333333333334,
-    "uptime_1d": 73.40277777777777,
+    "uptime_30m": 70.0,
+    "uptime_1d": 76.18055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
