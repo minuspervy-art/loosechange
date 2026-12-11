@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T05:56:01.251558Z",
- "reliability_at": "2026-12-11T05:56:01.251558Z",
+ "generated_at": "2026-12-11T23:38:49.399549Z",
+ "reliability_at": "2026-12-11T23:38:49.399549Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 474,
+ "total_models": 466,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -43,7 +43,7 @@
    },
    "reliability": {
     "uptime_30m": null,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.6694214876033,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -91,7 +91,7 @@
    },
    "reliability": {
     "uptime_30m": null,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.84871406959152,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -146,8 +146,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 0.0,
-    "uptime_1d": 97.96640141467728,
+    "uptime_30m": 100.0,
+    "uptime_1d": 71.60493827160494,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -248,8 +248,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 3.3333333333333335,
-    "uptime_1d": 96.66666666666667,
+    "uptime_30m": 100.0,
+    "uptime_1d": 30.97222222222222,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -302,7 +302,7 @@
      {
       "arena": "agents",
       "category": "spreadsheet",
-      "elo": 1139.0,
+      "elo": 1140.0,
       "win_rate": 45.5,
       "rank": 27
      },
@@ -337,7 +337,7 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1097.0,
+      "elo": 1096.0,
       "win_rate": 34.3,
       "rank": 95
      },
@@ -351,9 +351,9 @@
      {
       "arena": "models",
       "category": "uicomponent",
-      "elo": 1118.0,
+      "elo": 1117.0,
       "win_rate": 35.3,
-      "rank": 98
+      "rank": 99
      },
      {
       "arena": "models",
@@ -366,7 +366,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.79166666666667,
+    "uptime_1d": 99.86111111111111,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -411,7 +411,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.93055555555556,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -460,8 +460,8 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 904.0,
-      "win_rate": 20.7,
+      "elo": 903.0,
+      "win_rate": 20.6,
       "rank": 36
      },
      {
@@ -474,8 +474,8 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1064.0,
-      "win_rate": 25.7,
+      "elo": 1065.0,
+      "win_rate": 25.8,
       "rank": 101
      },
      {
@@ -502,8 +502,8 @@
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1116.0,
-      "win_rate": 25.8,
+      "elo": 1115.0,
+      "win_rate": 25.7,
       "rank": 80
      },
      {
@@ -524,7 +524,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.58333333333333,
+    "uptime_1d": 51.59722222222223,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -669,7 +669,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 90.55555555555556,
+    "uptime_1d": 98.125,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
