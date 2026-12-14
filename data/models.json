@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T21:47:31.740918Z",
- "reliability_at": "2026-12-13T21:47:31.740918Z",
+ "generated_at": "2026-12-14T14:18:59.156241Z",
+ "reliability_at": "2026-12-14T14:18:59.156241Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 466,
+ "total_models": 469,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 99.82788296041308,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,8 +90,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
-    "uptime_1d": 99.85141158989599,
+    "uptime_30m": 100.0,
+    "uptime_1d": 99.41348973607037,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -249,7 +249,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.86111111111111,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -296,20 +296,20 @@
       "arena": "agents",
       "category": "pdf",
       "elo": 1122.0,
-      "win_rate": 39.4,
+      "win_rate": 39.2,
       "rank": 43
      },
      {
       "arena": "agents",
       "category": "spreadsheet",
-      "elo": 1142.0,
+      "elo": 1143.0,
       "win_rate": 45.5,
-      "rank": 26
+      "rank": 24
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1073.0,
+      "elo": 1071.0,
       "win_rate": 36.8,
       "rank": 99
      },
@@ -323,7 +323,7 @@
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1183.0,
+      "elo": 1182.0,
       "win_rate": 34.9,
       "rank": 101
      },
@@ -337,7 +337,7 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1087.0,
+      "elo": 1089.0,
       "win_rate": 34.3,
       "rank": 98
      },
@@ -358,15 +358,15 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1180.0,
+      "elo": 1181.0,
       "win_rate": 34.5,
-      "rank": 105
+      "rank": 106
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.79166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -411,7 +411,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.79166666666667,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -460,36 +460,36 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 887.0,
-      "win_rate": 20.3,
+      "elo": 877.0,
+      "win_rate": 19.8,
       "rank": 37
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1072.0,
-      "win_rate": 34.7,
+      "elo": 1065.0,
+      "win_rate": 33.7,
       "rank": 48
      },
      {
       "arena": "agents",
       "category": "spreadsheet",
-      "elo": 737.0,
+      "elo": 736.0,
       "win_rate": 8.7,
-      "rank": 48
+      "rank": 49
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1057.0,
-      "win_rate": 25.5,
+      "elo": 1053.0,
+      "win_rate": 25.3,
       "rank": 102
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1188.0,
-      "win_rate": 31.4,
+      "elo": 1187.0,
+      "win_rate": 31.3,
       "rank": 96
      },
      {
@@ -502,16 +502,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1054.0,
-      "win_rate": 26.5,
+      "elo": 1055.0,
+      "win_rate": 26.3,
       "rank": 110
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1113.0,
-      "win_rate": 25.4,
-      "rank": 82
+      "elo": 1115.0,
+      "win_rate": 25.5,
+      "rank": 81
      },
      {
       "arena": "models",
@@ -523,9 +523,9 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1203.0,
-      "win_rate": 34.2,
-      "rank": 97
+      "elo": 1204.0,
+      "win_rate": 34.1,
+      "rank": 98
      }
     ]
    },
@@ -675,13 +675,159 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 98.33333333333333,
+    "uptime_30m": 93.33333333333333,
+    "uptime_1d": 99.30555555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
    },
    "first_seen": "2026-12-02T02:47:25.585486Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "z-ai/glm-5.3:free",
+   "name": "Z.ai: GLM 5.3 (free)",
+   "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves...",
+   "context_length": 1048576,
+   "max_completion_tokens": 943718,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "created": 1787086655,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": 32.0,
+    "coding": null,
+    "agentic": null,
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1177.0,
+      "win_rate": 52.2,
+      "rank": 30
+     },
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1201.0,
+      "win_rate": 52.7,
+      "rank": 21
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1267.0,
+      "win_rate": 55.4,
+      "rank": 23
+     },
+     {
+      "arena": "models",
+      "category": "asciiart",
+      "elo": 1177.0,
+      "win_rate": 46.0,
+      "rank": 29
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1338.0,
+      "win_rate": 52.0,
+      "rank": 26
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1246.0,
+      "win_rate": 50.4,
+      "rank": 39
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1260.0,
+      "win_rate": 50.4,
+      "rank": 27
+     },
+     {
+      "arena": "models",
+      "category": "svg",
+      "elo": 1291.0,
+      "win_rate": 50.6,
+      "rank": 23
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1275.0,
+      "win_rate": 53.2,
+      "rank": 27
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1328.0,
+      "win_rate": 52.1,
+      "rank": 26
+     },
+     {
+      "arena": "agents",
+      "category": "htmlslides",
+      "elo": 1189.0,
+      "win_rate": 39.1,
+      "rank": 2
+     },
+     {
+      "arena": "agents",
+      "category": "python-pptxslides",
+      "elo": 1216.0,
+      "win_rate": 47.6,
+      "rank": 10
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1270.0,
+      "win_rate": 54.2,
+      "rank": 8
+     }
+    ]
+   },
+   "reliability": {
+    "uptime_30m": 0.0,
+    "uptime_1d": 40.37735849056604,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-14T14:18:59.156241Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
@@ -730,6 +876,60 @@
     "providers": 0
    },
    "first_seen": "2026-12-03T02:29:02.501030Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "~z-ai/glm-latest:free",
+   "name": "Z.ai: GLM Latest (free)",
+   "description": "This model always redirects to the latest GLM model from Z.ai.",
+   "context_length": 1048576,
+   "max_completion_tokens": 943718,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "min_p",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_p"
+   ],
+   "created": 1787151053,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": null,
+    "uptime_1d": null,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 0
+   },
+   "first_seen": "2026-12-14T14:18:59.156241Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null

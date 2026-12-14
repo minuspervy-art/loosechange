@@ -243,6 +243,14 @@
    "removed": [
     "particle-ai/particle-1:free"
    ]
+  },
+  {
+   "ts": "2026-12-14T14:18:59.156241Z",
+   "added": [
+    "z-ai/glm-5.3:free",
+    "~z-ai/glm-latest:free"
+   ],
+   "removed": []
   }
  ]
 }
