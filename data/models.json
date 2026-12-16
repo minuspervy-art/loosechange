@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T12:02:19.666116Z",
- "reliability_at": "2026-12-15T12:02:19.666116Z",
+ "generated_at": "2026-12-16T05:58:48.220839Z",
+ "reliability_at": "2026-12-16T05:58:48.220839Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 470,
+ "total_models": 473,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,8 +42,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.835255354201,
+    "uptime_30m": null,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -90,8 +90,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.43342776203966,
+    "uptime_30m": null,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -189,7 +189,7 @@
     "top_p"
    ],
    "created": 1796741635,
-   "expiration_date": null,
+   "expiration_date": "2026-12-16",
    "knowledge_cutoff": null,
    "is_free_variant": true,
    "is_router": false,
@@ -248,8 +248,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 33.33333333333333,
-    "uptime_1d": 93.61111111111111,
+    "uptime_30m": 100.0,
+    "uptime_1d": 60.90277777777777,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -295,8 +295,8 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1132.0,
-      "win_rate": 39.4,
+      "elo": 1128.0,
+      "win_rate": 39.1,
       "rank": 42
      },
      {
@@ -304,14 +304,14 @@
       "category": "spreadsheet",
       "elo": 1143.0,
       "win_rate": 45.5,
-      "rank": 24
+      "rank": 25
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1070.0,
+      "elo": 1072.0,
       "win_rate": 36.8,
-      "rank": 99
+      "rank": 101
      },
      {
       "arena": "models",
@@ -325,7 +325,7 @@
       "category": "codecategories",
       "elo": 1183.0,
       "win_rate": 34.9,
-      "rank": 102
+      "rank": 103
      },
      {
       "arena": "models",
@@ -337,16 +337,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1089.0,
-      "win_rate": 34.3,
-      "rank": 98
+      "elo": 1086.0,
+      "win_rate": 34.2,
+      "rank": 100
      },
      {
       "arena": "models",
       "category": "svg",
       "elo": 1113.0,
       "win_rate": 31.9,
-      "rank": 83
+      "rank": 84
      },
      {
       "arena": "models",
@@ -358,15 +358,15 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1181.0,
+      "elo": 1180.0,
       "win_rate": 34.5,
-      "rank": 107
+      "rank": 108
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.72222222222223,
+    "uptime_1d": 88.26388888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -410,8 +410,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 86.66666666666667,
-    "uptime_1d": 99.375,
+    "uptime_30m": 100.0,
+    "uptime_1d": 98.88888888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -467,15 +467,15 @@
      {
       "arena": "agents",
       "category": "mobileapps",
-      "elo": 1134.0,
-      "win_rate": 39.7,
+      "elo": 1137.0,
+      "win_rate": 40.9,
       "rank": 42
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1071.0,
-      "win_rate": 34.4,
+      "elo": 1065.0,
+      "win_rate": 33.5,
       "rank": 48
      },
      {
@@ -483,21 +483,21 @@
       "category": "spreadsheet",
       "elo": 736.0,
       "win_rate": 8.7,
-      "rank": 49
+      "rank": 50
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1052.0,
-      "win_rate": 25.3,
-      "rank": 102
+      "elo": 1053.0,
+      "win_rate": 25.1,
+      "rank": 104
      },
      {
       "arena": "models",
       "category": "codecategories",
       "elo": 1188.0,
       "win_rate": 31.3,
-      "rank": 97
+      "rank": 98
      },
      {
       "arena": "models",
@@ -509,16 +509,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1055.0,
-      "win_rate": 26.3,
-      "rank": 110
+      "elo": 1051.0,
+      "win_rate": 26.1,
+      "rank": 112
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1113.0,
-      "win_rate": 25.3,
-      "rank": 82
+      "elo": 1111.0,
+      "win_rate": 25.2,
+      "rank": 85
      },
      {
       "arena": "models",
@@ -532,13 +532,13 @@
       "category": "website",
       "elo": 1204.0,
       "win_rate": 34.2,
-      "rank": 99
+      "rank": 100
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.79166666666667,
+    "uptime_1d": 99.375,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -644,12 +644,51 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
    },
    "first_seen": "2026-12-03T02:29:02.501030Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "context_length": 100000,
+   "max_completion_tokens": 90000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "tool_choice",
+    "tools"
+   ],
+   "created": 1797356898,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": 100.0,
+    "uptime_1d": 99.54407294832826,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-16T05:58:48.220839Z",
    "access": null,
    "access_checked_at": null,
    "congested_at": null
@@ -682,8 +721,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 98.81944444444444,
+    "uptime_30m": 100.0,
+    "uptime_1d": 92.63888888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -737,23 +776,23 @@
      {
       "arena": "agents",
       "category": "mobileapps",
-      "elo": 1177.0,
+      "elo": 1176.0,
       "win_rate": 52.2,
       "rank": 30
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1213.0,
-      "win_rate": 54.4,
-      "rank": 20
+      "elo": 1212.0,
+      "win_rate": 54.5,
+      "rank": 19
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1266.0,
+      "elo": 1268.0,
       "win_rate": 55.4,
-      "rank": 23
+      "rank": 25
      },
      {
       "arena": "models",
@@ -767,7 +806,7 @@
       "category": "codecategories",
       "elo": 1338.0,
       "win_rate": 52.0,
-      "rank": 27
+      "rank": 28
      },
      {
       "arena": "models",
@@ -779,16 +818,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1259.0,
+      "elo": 1256.0,
       "win_rate": 50.4,
-      "rank": 27
+      "rank": 29
      },
      {
       "arena": "models",
       "category": "svg",
       "elo": 1291.0,
       "win_rate": 50.6,
-      "rank": 23
+      "rank": 24
      },
      {
       "arena": "models",
@@ -801,8 +840,8 @@
       "arena": "models",
       "category": "website",
       "elo": 1328.0,
-      "win_rate": 52.1,
-      "rank": 27
+      "win_rate": 52.2,
+      "rank": 28
      },
      {
       "arena": "agents",
@@ -814,22 +853,22 @@
      {
       "arena": "agents",
       "category": "python-pptxslides",
-      "elo": 1216.0,
-      "win_rate": 47.6,
-      "rank": 10
+      "elo": 1187.0,
+      "win_rate": 42.9,
+      "rank": 14
      },
      {
       "arena": "agents",
       "category": "webapps",
       "elo": 1270.0,
       "win_rate": 54.2,
-      "rank": 8
+      "rank": 10
      }
     ]
    },
    "reliability": {
-    "uptime_30m": 51.724137931034484,
-    "uptime_1d": 26.824183460736624,
+    "uptime_30m": 100.0,
+    "uptime_1d": 81.93189715079917,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -943,6 +982,10 @@
   }
  ],
  "excluded": [
+  {
+   "id": "google/lyria-4",
+   "reason": "non-text generator (text,audio)"
+  },
   {
    "id": "google/lyria-3-pro-preview",
    "reason": "non-text generator (text,audio)"

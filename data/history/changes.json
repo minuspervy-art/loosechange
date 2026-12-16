@@ -251,6 +251,13 @@
     "~z-ai/glm-latest:free"
    ],
    "removed": []
+  },
+  {
+   "ts": "2026-12-16T05:58:48.220839Z",
+   "added": [
+    "scaledown/toolcall-fast:free"
+   ],
+   "removed": []
   }
  ]
 }
