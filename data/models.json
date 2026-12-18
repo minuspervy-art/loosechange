@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T00:41:17.316309Z",
- "reliability_at": "2026-12-18T00:41:17.316309Z",
+ "generated_at": "2026-12-18T09:44:11.516280Z",
+ "reliability_at": "2026-12-18T09:44:11.516280Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 471,
+ "total_models": 472,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -629,7 +629,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.30555555555556,
+    "uptime_1d": 99.44444444444444,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -813,8 +813,8 @@
     ]
    },
    "reliability": {
-    "uptime_30m": 70.0,
-    "uptime_1d": 86.4808362369338,
+    "uptime_30m": 65.51724137931035,
+    "uptime_1d": 91.4804469273743,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
