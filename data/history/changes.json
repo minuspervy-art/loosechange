@@ -265,6 +265,13 @@
    "removed": [
     "meta/muse-ember-1.1:free"
    ]
+  },
+  {
+   "ts": "2026-12-19T05:21:23.827914Z",
+   "added": [
+    "prime-intellect/intellect-4:free"
+   ],
+   "removed": []
   }
  ]
 }
