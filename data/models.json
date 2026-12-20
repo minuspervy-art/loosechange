@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T05:11:12.031622Z",
- "reliability_at": "2026-12-20T05:11:12.031622Z",
+ "generated_at": "2026-12-20T12:27:54.896506Z",
+ "reliability_at": "2026-12-20T12:27:54.896506Z",
  "source": "https://openrouter.ai/api/v1/models",
  "total_models": 479,
  "models": [
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -195,7 +195,7 @@
    },
    "reliability": {
     "uptime_30m": 0.0,
-    "uptime_1d": 0.1388888888888889,
+    "uptime_1d": 0.20833333333333334,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -241,8 +241,8 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1110.0,
-      "win_rate": 37.5,
+      "elo": 1109.0,
+      "win_rate": 37.7,
       "rank": 45
      },
      {
@@ -256,7 +256,7 @@
       "arena": "models",
       "category": "3d",
       "elo": 1067.0,
-      "win_rate": 36.8,
+      "win_rate": 36.7,
       "rank": 104
      },
      {
@@ -284,15 +284,15 @@
       "arena": "models",
       "category": "gamedev",
       "elo": 1083.0,
-      "win_rate": 34.3,
-      "rank": 105
+      "win_rate": 34.2,
+      "rank": 104
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1114.0,
+      "elo": 1113.0,
       "win_rate": 32.0,
-      "rank": 83
+      "rank": 84
      },
      {
       "arena": "models",
@@ -312,7 +312,7 @@
    },
    "reliability": {
     "uptime_30m": 0.0,
-    "uptime_1d": 91.09874826147427,
+    "uptime_1d": 69.4006309148265,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -408,20 +408,20 @@
       "category": "codetovideo",
       "elo": 876.0,
       "win_rate": 19.9,
-      "rank": 37
+      "rank": 36
      },
      {
       "arena": "agents",
       "category": "mobileapps",
       "elo": 1115.0,
-      "win_rate": 37.4,
+      "win_rate": 37.2,
       "rank": 53
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1062.0,
-      "win_rate": 33.2,
+      "elo": 1060.0,
+      "win_rate": 33.0,
       "rank": 48
      },
      {
@@ -462,7 +462,7 @@
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1113.0,
+      "elo": 1112.0,
       "win_rate": 25.3,
       "rank": 85
      },
@@ -477,14 +477,14 @@
       "arena": "models",
       "category": "website",
       "elo": 1204.0,
-      "win_rate": 34.2,
+      "win_rate": 34.1,
       "rank": 102
      }
     ]
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 81.80555555555556,
+    "uptime_30m": 100.0,
+    "uptime_1d": 97.29166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -680,7 +680,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.79166666666667,
+    "uptime_1d": 99.86111111111111,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -719,7 +719,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 97.84722222222221,
+    "uptime_1d": 99.02777777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -789,7 +789,7 @@
       "category": "3d",
       "elo": 1262.0,
       "win_rate": 55.2,
-      "rank": 28
+      "rank": 29
      },
      {
       "arena": "models",
@@ -836,7 +836,7 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1328.0,
+      "elo": 1327.0,
       "win_rate": 52.1,
       "rank": 30
      },
@@ -850,7 +850,7 @@
      {
       "arena": "agents",
       "category": "python-pptxslides",
-      "elo": 1173.0,
+      "elo": 1169.0,
       "win_rate": 42.7,
       "rank": 15
      },
@@ -864,8 +864,8 @@
     ]
    },
    "reliability": {
-    "uptime_30m": 50.0,
-    "uptime_1d": 78.9399293286219,
+    "uptime_30m": 100.0,
+    "uptime_1d": 82.19081272084806,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
