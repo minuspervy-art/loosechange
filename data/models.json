@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T10:22:38.267774Z",
- "reliability_at": "2026-12-22T10:22:38.267774Z",
+ "generated_at": "2026-12-22T19:24:06.078058Z",
+ "reliability_at": "2026-12-22T19:24:06.078058Z",
  "source": "https://openrouter.ai/api/v1/models",
  "total_models": 488,
  "models": [
@@ -42,8 +42,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.84520123839009,
+    "uptime_30m": null,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -147,7 +147,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 98.40277777777777,
+    "uptime_1d": 99.79166666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -195,7 +195,7 @@
    },
    "reliability": {
     "uptime_30m": 3.3333333333333335,
-    "uptime_1d": 5.138888888888888,
+    "uptime_1d": 5.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -240,9 +240,16 @@
     "design_arena": [
      {
       "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1156.0,
+      "win_rate": 44.4,
+      "rank": 41
+     },
+     {
+      "arena": "agents",
       "category": "pdf",
-      "elo": 1115.0,
-      "win_rate": 38.9,
+      "elo": 1112.0,
+      "win_rate": 38.6,
       "rank": 46
      },
      {
@@ -255,7 +262,7 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1067.0,
+      "elo": 1066.0,
       "win_rate": 36.7,
       "rank": 107
      },
@@ -269,9 +276,9 @@
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1182.0,
+      "elo": 1183.0,
       "win_rate": 34.9,
-      "rank": 109
+      "rank": 110
      },
      {
       "arena": "models",
@@ -283,9 +290,9 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1083.0,
+      "elo": 1082.0,
       "win_rate": 34.2,
-      "rank": 102
+      "rank": 104
      },
      {
       "arena": "models",
@@ -306,13 +313,13 @@
       "category": "website",
       "elo": 1180.0,
       "win_rate": 34.5,
-      "rank": 112
+      "rank": 113
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 47.070124879923156,
+    "uptime_1d": 71.80555555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -406,22 +413,29 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 854.0,
+      "elo": 852.0,
       "win_rate": 19.0,
       "rank": 38
      },
      {
       "arena": "agents",
+      "category": "fullstack",
+      "elo": 1113.0,
+      "win_rate": 23.9,
+      "rank": 47
+     },
+     {
+      "arena": "agents",
       "category": "mobileapps",
-      "elo": 1124.0,
-      "win_rate": 38.6,
-      "rank": 48
+      "elo": 1123.0,
+      "win_rate": 38.4,
+      "rank": 52
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1060.0,
-      "win_rate": 33.3,
+      "elo": 1057.0,
+      "win_rate": 33.0,
       "rank": 50
      },
      {
@@ -434,8 +448,8 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1052.0,
-      "win_rate": 25.3,
+      "elo": 1051.0,
+      "win_rate": 25.1,
       "rank": 110
      },
      {
@@ -443,7 +457,7 @@
       "category": "codecategories",
       "elo": 1187.0,
       "win_rate": 31.1,
-      "rank": 104
+      "rank": 105
      },
      {
       "arena": "models",
@@ -457,13 +471,13 @@
       "category": "gamedev",
       "elo": 1047.0,
       "win_rate": 25.9,
-      "rank": 116
+      "rank": 118
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1111.0,
-      "win_rate": 25.2,
+      "elo": 1113.0,
+      "win_rate": 25.4,
       "rank": 85
      },
      {
@@ -478,13 +492,13 @@
       "category": "website",
       "elo": 1205.0,
       "win_rate": 34.3,
-      "rank": 103
+      "rank": 104
      }
     ]
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 95.34722222222223,
+    "uptime_30m": 100.0,
+    "uptime_1d": 94.375,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -510,6 +524,7 @@
    "supported_parameters": [
     "frequency_penalty",
     "include_reasoning",
+    "logit_bias",
     "logprobs",
     "max_completion_tokens",
     "max_tokens",
@@ -554,6 +569,65 @@
    "congested_at": null
   },
   {
+   "id": "particle-ai/particle-1:free",
+   "name": "Particle AI: Particle-1 (free)",
+   "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+   "context_length": 1048576,
+   "max_completion_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logit_bias",
+    "logprobs",
+    "max_tokens",
+    "min_p",
+    "parallel_tool_calls",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "created": 1793207893,
+   "expiration_date": null,
+   "knowledge_cutoff": null,
+   "is_free_variant": true,
+   "is_router": false,
+   "benchmarks": {
+    "intelligence": null,
+    "coding": null,
+    "agentic": null,
+    "design_arena": []
+   },
+   "reliability": {
+    "uptime_30m": 96.66666666666667,
+    "uptime_1d": 99.76905311778292,
+    "latency_30m": null,
+    "throughput_30m": null,
+    "providers": 1
+   },
+   "first_seen": "2026-12-22T19:24:06.078058Z",
+   "access": null,
+   "access_checked_at": null,
+   "congested_at": null
+  },
+  {
    "id": "prime-intellect/intellect-4:free",
    "name": "Prime Intellect: INTELLECT-4 (free)",
    "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
@@ -593,7 +667,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 98.94291754756871,
+    "uptime_1d": 90.47619047619048,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -652,45 +726,6 @@
    "congested_at": null
   },
   {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "ScaleDown: Toolcall Fast (free)",
-   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-   "context_length": 100000,
-   "max_completion_tokens": 90000,
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "supported_parameters": [
-    "tool_choice",
-    "tools"
-   ],
-   "created": 1797356898,
-   "expiration_date": null,
-   "knowledge_cutoff": null,
-   "is_free_variant": true,
-   "is_router": false,
-   "benchmarks": {
-    "intelligence": null,
-    "coding": null,
-    "agentic": null,
-    "design_arena": []
-   },
-   "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 98.81944444444444,
-    "latency_30m": null,
-    "throughput_30m": null,
-    "providers": 1
-   },
-   "first_seen": "2026-12-16T05:58:48.220839Z",
-   "access": null,
-   "access_checked_at": null,
-   "congested_at": null
-  },
-  {
    "id": "scaledown/toolcall:free",
    "name": "ScaleDown: Toolcall (free)",
    "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool...",
@@ -718,8 +753,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 80.0,
-    "uptime_1d": 95.34722222222223,
+    "uptime_30m": 90.0,
+    "uptime_1d": 74.02777777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -775,7 +810,7 @@
       "category": "mobileapps",
       "elo": 1172.0,
       "win_rate": 52.2,
-      "rank": 33
+      "rank": 34
      },
      {
       "arena": "agents",
@@ -787,7 +822,7 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1262.0,
+      "elo": 1261.0,
       "win_rate": 55.1,
       "rank": 31
      },
@@ -801,9 +836,9 @@
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1337.0,
+      "elo": 1338.0,
       "win_rate": 52.0,
-      "rank": 33
+      "rank": 34
      },
      {
       "arena": "models",
@@ -815,14 +850,14 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1253.0,
+      "elo": 1252.0,
       "win_rate": 50.4,
-      "rank": 32
+      "rank": 34
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1292.0,
+      "elo": 1291.0,
       "win_rate": 50.6,
       "rank": 24
      },
@@ -836,7 +871,7 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1327.0,
+      "elo": 1328.0,
       "win_rate": 52.1,
       "rank": 32
      },
