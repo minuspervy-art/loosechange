@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T19:24:06.078058Z",
- "reliability_at": "2026-12-22T19:24:06.078058Z",
+ "generated_at": "2026-12-23T01:26:59.151999Z",
+ "reliability_at": "2026-12-23T01:26:59.151999Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 488,
+ "total_models": 487,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
+    "uptime_30m": null,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -194,8 +194,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 3.3333333333333335,
-    "uptime_1d": 5.0,
+    "uptime_30m": 36.666666666666664,
+    "uptime_1d": 8.75,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -241,15 +241,15 @@
      {
       "arena": "agents",
       "category": "mobileapps",
-      "elo": 1156.0,
-      "win_rate": 44.4,
+      "elo": 1158.0,
+      "win_rate": 44.7,
       "rank": 41
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1112.0,
-      "win_rate": 38.6,
+      "elo": 1115.0,
+      "win_rate": 39.0,
       "rank": 46
      },
      {
@@ -262,9 +262,9 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1066.0,
+      "elo": 1064.0,
       "win_rate": 36.7,
-      "rank": 107
+      "rank": 108
      },
      {
       "arena": "models",
@@ -290,16 +290,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1082.0,
+      "elo": 1074.0,
       "win_rate": 34.2,
-      "rank": 104
+      "rank": 106
      },
      {
       "arena": "models",
       "category": "svg",
       "elo": 1114.0,
       "win_rate": 32.0,
-      "rank": 83
+      "rank": 84
      },
      {
       "arena": "models",
@@ -311,7 +311,7 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1180.0,
+      "elo": 1181.0,
       "win_rate": 34.5,
       "rank": 113
      }
@@ -319,7 +319,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 71.80555555555556,
+    "uptime_1d": 95.48611111111111,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -413,15 +413,15 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 852.0,
-      "win_rate": 19.0,
+      "elo": 850.0,
+      "win_rate": 18.9,
       "rank": 38
      },
      {
       "arena": "agents",
       "category": "fullstack",
-      "elo": 1113.0,
-      "win_rate": 23.9,
+      "elo": 1112.0,
+      "win_rate": 23.8,
       "rank": 47
      },
      {
@@ -429,7 +429,7 @@
       "category": "mobileapps",
       "elo": 1123.0,
       "win_rate": 38.4,
-      "rank": 52
+      "rank": 53
      },
      {
       "arena": "agents",
@@ -448,15 +448,15 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1051.0,
-      "win_rate": 25.1,
-      "rank": 110
+      "elo": 1047.0,
+      "win_rate": 24.9,
+      "rank": 111
      },
      {
       "arena": "models",
       "category": "codecategories",
       "elo": 1187.0,
-      "win_rate": 31.1,
+      "win_rate": 31.0,
       "rank": 105
      },
      {
@@ -469,16 +469,16 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1047.0,
+      "elo": 1040.0,
       "win_rate": 25.9,
-      "rank": 118
+      "rank": 119
      },
      {
       "arena": "models",
       "category": "svg",
-      "elo": 1113.0,
-      "win_rate": 25.4,
-      "rank": 85
+      "elo": 1114.0,
+      "win_rate": 25.5,
+      "rank": 83
      },
      {
       "arena": "models",
@@ -491,14 +491,14 @@
       "arena": "models",
       "category": "website",
       "elo": 1205.0,
-      "win_rate": 34.3,
+      "win_rate": 34.2,
       "rank": 104
      }
     ]
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 94.375,
+    "uptime_30m": 83.33333333333334,
+    "uptime_1d": 94.09722222222221,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -616,8 +616,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 96.66666666666667,
-    "uptime_1d": 99.76905311778292,
+    "uptime_30m": 100.0,
+    "uptime_1d": 99.87293519695044,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -666,8 +666,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 90.47619047619048,
+    "uptime_30m": 69.23076923076923,
+    "uptime_1d": 87.96829971181556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -715,7 +715,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.93055555555556,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -753,8 +753,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 90.0,
-    "uptime_1d": 74.02777777777779,
+    "uptime_30m": 100.0,
+    "uptime_1d": 60.06944444444444,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -796,7 +796,7 @@
     "top_p"
    ],
    "created": 1787086655,
-   "expiration_date": null,
+   "expiration_date": "2027-01-07",
    "knowledge_cutoff": null,
    "is_free_variant": true,
    "is_router": false,
@@ -810,21 +810,21 @@
       "category": "mobileapps",
       "elo": 1172.0,
       "win_rate": 52.2,
-      "rank": 34
+      "rank": 35
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1216.0,
+      "elo": 1215.0,
       "win_rate": 55.7,
       "rank": 21
      },
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1261.0,
+      "elo": 1259.0,
       "win_rate": 55.1,
-      "rank": 31
+      "rank": 32
      },
      {
       "arena": "models",
@@ -850,9 +850,9 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1252.0,
+      "elo": 1244.0,
       "win_rate": 50.4,
-      "rank": 34
+      "rank": 35
      },
      {
       "arena": "models",
@@ -990,7 +990,7 @@
     "top_p"
    ],
    "created": 1787151053,
-   "expiration_date": null,
+   "expiration_date": "2027-01-07",
    "knowledge_cutoff": null,
    "is_free_variant": true,
    "is_router": false,
