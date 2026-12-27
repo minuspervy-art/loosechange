@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-27T05:53:37.357872Z",
- "reliability_at": "2026-12-27T05:53:37.357872Z",
+ "generated_at": "2026-12-27T13:27:58.993118Z",
+ "reliability_at": "2026-12-27T13:27:58.993118Z",
  "source": "https://openrouter.ai/api/v1/models",
  "total_models": 496,
  "models": [
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,7 +90,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
+    "uptime_30m": 100.0,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -195,7 +195,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 95.90277777777779,
+    "uptime_1d": 99.51388888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -241,8 +241,8 @@
      {
       "arena": "agents",
       "category": "mobileapps",
-      "elo": 1168.0,
-      "win_rate": 44.8,
+      "elo": 1169.0,
+      "win_rate": 45.1,
       "rank": 41
      },
      {
@@ -264,7 +264,7 @@
       "category": "3d",
       "elo": 1058.0,
       "win_rate": 36.7,
-      "rank": 111
+      "rank": 112
      },
      {
       "arena": "models",
@@ -298,7 +298,7 @@
       "arena": "models",
       "category": "svg",
       "elo": 1114.0,
-      "win_rate": 32.0,
+      "win_rate": 31.9,
       "rank": 84
      },
      {
@@ -413,29 +413,29 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 842.0,
-      "win_rate": 18.5,
+      "elo": 836.0,
+      "win_rate": 18.6,
       "rank": 39
      },
      {
       "arena": "agents",
       "category": "fullstack",
       "elo": 1107.0,
-      "win_rate": 22.7,
-      "rank": 53
+      "win_rate": 22.9,
+      "rank": 52
      },
      {
       "arena": "agents",
       "category": "mobileapps",
-      "elo": 1148.0,
-      "win_rate": 40.3,
-      "rank": 48
+      "elo": 1147.0,
+      "win_rate": 40.2,
+      "rank": 49
      },
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1071.0,
-      "win_rate": 35.0,
+      "elo": 1073.0,
+      "win_rate": 35.2,
       "rank": 50
      },
      {
@@ -448,15 +448,15 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1038.0,
-      "win_rate": 24.6,
-      "rank": 113
+      "elo": 1042.0,
+      "win_rate": 24.9,
+      "rank": 114
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1186.0,
-      "win_rate": 30.8,
+      "elo": 1187.0,
+      "win_rate": 30.9,
       "rank": 107
      },
      {
@@ -469,7 +469,7 @@
      {
       "arena": "models",
       "category": "gamedev",
-      "elo": 1037.0,
+      "elo": 1038.0,
       "win_rate": 25.8,
       "rank": 122
      },
@@ -490,15 +490,15 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1204.0,
+      "elo": 1205.0,
       "win_rate": 34.1,
-      "rank": 107
+      "rank": 106
      }
     ]
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 96.31944444444444,
+    "uptime_1d": 98.81944444444444,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -667,7 +667,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 100.0,
+    "uptime_1d": 99.65277777777779,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -714,8 +714,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 87.77777777777777,
+    "uptime_30m": 90.0,
+    "uptime_1d": 94.16666666666667,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -754,7 +754,7 @@
    },
    "reliability": {
     "uptime_30m": 0.0,
-    "uptime_1d": 50.943396226415096,
+    "uptime_1d": 21.872816212438853,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -808,9 +808,9 @@
      {
       "arena": "agents",
       "category": "fullstack",
-      "elo": 1413.0,
-      "win_rate": 60.4,
-      "rank": 4
+      "elo": 1411.0,
+      "win_rate": 60.3,
+      "rank": 5
      },
      {
       "arena": "agents",
@@ -829,9 +829,9 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1253.0,
+      "elo": 1252.0,
       "win_rate": 55.1,
-      "rank": 34
+      "rank": 36
      },
      {
       "arena": "models",
@@ -878,9 +878,9 @@
      {
       "arena": "models",
       "category": "website",
-      "elo": 1328.0,
-      "win_rate": 52.2,
-      "rank": 34
+      "elo": 1327.0,
+      "win_rate": 52.1,
+      "rank": 35
      },
      {
       "arena": "agents",
