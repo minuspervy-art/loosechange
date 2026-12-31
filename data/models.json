@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T06:35:31.609203Z",
- "reliability_at": "2026-12-31T06:35:31.609203Z",
+ "generated_at": "2026-12-31T17:16:33.528495Z",
+ "reliability_at": "2026-12-31T17:16:33.528495Z",
  "source": "https://openrouter.ai/api/v1/models",
- "total_models": 491,
+ "total_models": 489,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -42,8 +42,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
-    "uptime_1d": 99.02439024390245,
+    "uptime_30m": 100.0,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -90,8 +90,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": null,
-    "uptime_1d": 98.49849849849849,
+    "uptime_30m": 100.0,
+    "uptime_1d": 99.84472049689441,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -195,8 +195,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 76.66666666666667,
-    "uptime_1d": 76.52777777777777,
+    "uptime_30m": 10.0,
+    "uptime_1d": 45.763888888888886,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -249,7 +249,7 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1096.0,
+      "elo": 1095.0,
       "win_rate": 37.0,
       "rank": 50
      },
@@ -279,7 +279,7 @@
       "category": "codecategories",
       "elo": 1183.0,
       "win_rate": 34.8,
-      "rank": 113
+      "rank": 114
      },
      {
       "arena": "models",
@@ -300,7 +300,7 @@
       "category": "svg",
       "elo": 1113.0,
       "win_rate": 31.9,
-      "rank": 84
+      "rank": 85
      },
      {
       "arena": "models",
@@ -414,7 +414,7 @@
      {
       "arena": "agents",
       "category": "codetovideo",
-      "elo": 822.0,
+      "elo": 821.0,
       "win_rate": 18.5,
       "rank": 39
      },
@@ -435,8 +435,8 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1072.0,
-      "win_rate": 35.1,
+      "elo": 1070.0,
+      "win_rate": 34.9,
       "rank": 53
      },
      {
@@ -449,16 +449,16 @@
      {
       "arena": "models",
       "category": "3d",
-      "elo": 1042.0,
-      "win_rate": 24.9,
+      "elo": 1040.0,
+      "win_rate": 24.7,
       "rank": 115
      },
      {
       "arena": "models",
       "category": "codecategories",
-      "elo": 1187.0,
-      "win_rate": 30.7,
-      "rank": 108
+      "elo": 1186.0,
+      "win_rate": 30.6,
+      "rank": 109
      },
      {
       "arena": "models",
@@ -479,7 +479,7 @@
       "category": "svg",
       "elo": 1113.0,
       "win_rate": 25.2,
-      "rank": 83
+      "rank": 84
      },
      {
       "arena": "models",
@@ -498,8 +498,8 @@
     ]
    },
    "reliability": {
-    "uptime_30m": 33.33333333333333,
-    "uptime_1d": 81.59722222222221,
+    "uptime_30m": 100.0,
+    "uptime_1d": 83.26388888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -716,7 +716,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.16666666666667,
+    "uptime_1d": 99.86111111111111,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -754,8 +754,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 97.01388888888889,
+    "uptime_30m": 0.0,
+    "uptime_1d": 70.83333333333334,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -809,8 +809,8 @@
      {
       "arena": "agents",
       "category": "fullstack",
-      "elo": 1403.0,
-      "win_rate": 58.2,
+      "elo": 1405.0,
+      "win_rate": 58.7,
       "rank": 5
      },
      {
@@ -823,8 +823,8 @@
      {
       "arena": "agents",
       "category": "pdf",
-      "elo": 1203.0,
-      "win_rate": 53.6,
+      "elo": 1204.0,
+      "win_rate": 53.9,
       "rank": 23
      },
      {
@@ -846,7 +846,7 @@
       "category": "codecategories",
       "elo": 1338.0,
       "win_rate": 52.0,
-      "rank": 36
+      "rank": 37
      },
      {
       "arena": "models",
@@ -880,7 +880,7 @@
       "arena": "models",
       "category": "website",
       "elo": 1328.0,
-      "win_rate": 52.1,
+      "win_rate": 52.2,
       "rank": 35
      },
      {
