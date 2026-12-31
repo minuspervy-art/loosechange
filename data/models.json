@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T17:16:33.528495Z",
- "reliability_at": "2026-12-31T17:16:33.528495Z",
+ "generated_at": "2026-12-31T23:40:13.675945Z",
+ "reliability_at": "2026-12-31T23:40:13.675945Z",
  "source": "https://openrouter.ai/api/v1/models",
  "total_models": 489,
  "models": [
@@ -42,7 +42,7 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
+    "uptime_30m": null,
     "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
@@ -90,8 +90,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 100.0,
-    "uptime_1d": 99.84472049689441,
+    "uptime_30m": null,
+    "uptime_1d": 99.85380116959064,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -148,7 +148,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.86111111111111,
+    "uptime_1d": 99.93055555555556,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -195,8 +195,8 @@
     "design_arena": []
    },
    "reliability": {
-    "uptime_30m": 10.0,
-    "uptime_1d": 45.763888888888886,
+    "uptime_30m": 13.333333333333334,
+    "uptime_1d": 29.583333333333332,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -499,7 +499,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 83.26388888888889,
+    "uptime_1d": 97.01388888888889,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -716,7 +716,7 @@
    },
    "reliability": {
     "uptime_30m": 100.0,
-    "uptime_1d": 99.86111111111111,
+    "uptime_1d": 100.0,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
@@ -755,7 +755,7 @@
    },
    "reliability": {
     "uptime_30m": 0.0,
-    "uptime_1d": 70.83333333333334,
+    "uptime_1d": 44.375,
     "latency_30m": null,
     "throughput_30m": null,
     "providers": 1
